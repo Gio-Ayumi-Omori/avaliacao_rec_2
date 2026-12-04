@@ -43,10 +43,10 @@ public class ControleFinanceiro {
                         // Senão, some 'valorReceita' nas variáveis 'saldo' e 'totalReceitas' e avise que deu certo.
                     
                     if (valorReceita <=0){
-                    System.out.println ("ERRO!! seu valor nao foi correspondido")
+                    System.out.println ("ERRO!! seu valor nao foi correspondido");
                     }else {
-                        valorReceita = saldo + totalReceita
-                        System.out.println("CERTO!! foi correspondida")
+                        valorReceita = valorReceita + saldo + totalReceitas;
+                        System.out.println("CERTO!! foi correspondida");
                     }
 
                     break;
