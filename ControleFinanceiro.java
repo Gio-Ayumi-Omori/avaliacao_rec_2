@@ -67,6 +67,7 @@ public class ControleFinanceiro {
                         // - Some 'valorDespesa' em 'totalDespesas'
                         // - Adicione na lista: historicoDespesas = historicoDespesas + " - " + nomeDespesa + ": R$ " + valorDespesa + "\n";
 
+                    
                     break;
 
                 case 3:
@@ -79,6 +80,13 @@ public class ControleFinanceiro {
 
                     // Arrume 3: Se 'valorMeta' <= 0, mostre erro.
                         // Senão, guarde 'valorMeta' na variável 'objetivoMeta' e mostre mensagem de sucesso.
+
+                    if (valorMeta <=0){
+                    System.out.println ("ERRO!! sua meta nao foi correspondido");
+                    }else {
+                        valorMeta = objetivoMeta;
+                        System.out.println("SUCESSO!! foi correspondida");
+                    }
 
                     break;
 
